@@ -229,8 +229,10 @@ def page_css(accent):
 
 def says(text):
     """Wrap each sentence so the read-aloud feature can highlight it."""
-    parts = re.split(r'(?<=[.!?”])\s+(?=[A-Z“$₹0-9])', text.strip())
-    return ' '.join(f'<span class="say">{e(p)}</span>' for p in parts)
+    parts = re.split(r'(?<=[.!?”])\s+(?=[A-Z“$₹0-9*])', text.strip())
+    # **words** in an issue file come out bold.
+    bold = lambda t: re.sub(r'\*\*(.+?)\*\*', r'<strong>\1</strong>', t)  # noqa: E731
+    return ' '.join(f'<span class="say">{bold(e(p))}</span>' for p in parts)
 
 
 def topbar(A, canvas=False):
