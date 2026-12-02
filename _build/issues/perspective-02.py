@@ -51,6 +51,6 @@ BODY = [
     ('point', '01', 'Measure the fix rate, not the find rate', 'Ask how long a serious fix waits before it goes live, and whose job it is.'),
     ('point', '02', 'Know what you run', 'You can’t fix software you don’t know you have.'),
     ('point', '03', 'Treat every AI agent like a new intern with keys', 'Give it only the access the task needs.'),
-    ('quote', '“There are two types of companies: those that have been hacked, and those who don’t yet know they have been hacked.”', 'John Chambers, former CEO of Cisco'),
+    ('quote', '“Security is a process, not a product.”', 'Bruce Schneier, security expert'),
     ('end', 'The hackers have already hired AI. The Hacking Discount has made breaking in cheap, and slow managers expensive.'),
 ]
