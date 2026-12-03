@@ -33,7 +33,7 @@ ISSUE = {
 }
 
 BODY = [
-    ('p', 'If you were planning a career in cybercrime, congratulations on your timing. The tools are cheap, every target is online, and your newest accomplice never sleeps. Not that any of us at SPJIMR are tempted. We believe in wise innovation, and besides, cybercrime doesn’t come with a PPO.'),
+    ('p', 'If you know someone planning a career in cybercrime, congratulate them on their timing. The tools are cheap, every target is online, and their newest accomplice never sleeps. Not that any of us at SPJIMR are tempted. We believe in wise innovation, and besides, cybercrime doesn’t come with a PPO.'),
     ('p', 'CERT-In, India’s cybersecurity agency, handled **29.4 lakh cyber incidents** in 2025, more than double the 13.9 lakh of 2022. Last month, government agencies warned that attackers using AI tools had triggered multi-crore unauthorised payments at Indian banks and fintechs. CERT-In says such tools now cut the time from breaking in to doing damage from days to a few hours.'),
     ('fig', 'images/cert-in-incidents-blue.jpg', 'Bar chart of cyber incidents handled by CERT-In: 14.0 lakh in 2021, 13.9 lakh in 2022, 15.9 lakh in 2023, 20.4 lakh in 2024 and 29.4 lakh in 2025', '2025 alone had 9 lakh more incidents than 2024.'),
     ('p', 'Behind these numbers is what I call **the Hacking Discount**: AI has made breaking into computer systems cheap enough for almost anyone, while fixing the holes still lags far behind.'),
