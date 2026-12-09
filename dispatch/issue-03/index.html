@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DiSPatch · Issue 3 · Analytics Club, SPJIMR</title>
+<meta name="description" content="The fortnight in AI: cracked codes, brakes and big bills. DiSPatch from the Analytics Club, SPJIMR.">
+<meta property="og:title" content="DiSPatch · Issue 3">
+<meta property="og:description" content="The fortnight in AI: cracked codes, brakes and big bills.">
+<meta property="og:url" content="https://analyticsclub-spjimr.github.io/newsletters/dispatch/issue-03/">
+<meta property="og:image" content="https://analyticsclub-spjimr.github.io/newsletters/dispatch/issue-03/images/cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F7ECE8">
+<meta name="color-scheme" content="light">
+<link rel="icon" type="image/png" href="../../assets/favicon.png">
+<link rel="apple-touch-icon" href="../../assets/logo-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@700&amp;display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:#F7ECE8}
+.pg{background:#F7ECE8;color:#14161B;font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;line-height:1.5}
+.pg a{color:#A82A16}
+.pg img{display:block;max-width:100%;height:auto}
+.wrap{max-width:760px;margin:0 auto;padding:0 24px}
+.top{background:#fff;border-bottom:1px solid #ECE4DF}
+.top .wrap{max-width:1120px;display:flex;align-items:center;gap:12px;padding-top:12px;padding-bottom:12px}
+.logo{position:relative;flex:none;display:inline-block;width:44px;height:44px;border-radius:10px;background:#EFE8F6;overflow:hidden}
+.logo .ph{position:absolute;top:0;left:0;right:0;bottom:0;display:flex;align-items:center;justify-content:center;font:700 14px/1 'Helvetica Neue',Helvetica,Arial,sans-serif;letter-spacing:.3px;color:#522381}
+.pg .logo img{position:relative;width:44px;height:44px;border-radius:10px}
+.club b{display:block;font-size:16px;line-height:1.2}
+.club span{display:block;font-size:12px;letter-spacing:2px;color:#6B6F78}
+.mast{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:34px}
+.wordmark{display:block;font-family:'Exo 2','Helvetica Neue',Helvetica,Arial,sans-serif;font-weight:700;font-size:40px;line-height:1.05;letter-spacing:-.5px}
+.wordmark span{color:#C8361F}
+.tagline{display:block;margin-top:6px;font-size:16px;color:#6B6F78}
+.stamp{flex:none;display:inline-block;transform:rotate(-7deg);border:3px double #C8361F;border-radius:4px;padding:7px 12px;color:#C8361F;font-family:'Courier New',Courier,monospace;font-size:14px;font-weight:700;letter-spacing:3px;line-height:1.1;text-align:center}
+.dateline{display:flex;justify-content:space-between;gap:12px;margin-top:20px;padding:7px 0;border-top:1px solid #14161B;border-bottom:3px double #14161B;font-family:Georgia,'Times New Roman',serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:#14161B}
+h1{margin:30px 0 0;font-size:clamp(28px,6.4vw,46px);line-height:1.12;letter-spacing:-.025em}
+.meta{margin:12px 0 0;font-size:15px;color:#6B6F78}
+.cover{position:relative;margin-top:34px;color:#C8361F}
+.cover img{width:100%;border-radius:14px}
+.c{position:absolute;width:16px;height:16px;border:0 solid currentColor}
+.c.tl{top:-8px;left:-8px;border-top-width:2px;border-left-width:2px}
+.c.tr{top:-8px;right:-8px;border-top-width:2px;border-right-width:2px}
+.c.bl{bottom:-8px;left:-8px;border-bottom-width:2px;border-left-width:2px}
+.c.br{bottom:-8px;right:-8px;border-bottom-width:2px;border-right-width:2px}
+.mono{font-family:ui-monospace,'SF Mono',Menlo,Consolas,'Courier New',monospace;letter-spacing:1px}
+.label{font-size:12px;color:#6B6F78}
+.numbers{margin-top:34px;background:#fff;border:1px solid #ECE4DF;border-radius:16px;padding:20px 22px}
+.numgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:14px}
+.num b{display:block;font-size:30px;line-height:1.1;letter-spacing:-.5px;color:#C8361F}
+.num span{display:block;margin-top:4px;font-size:14px;line-height:1.4;color:#4A4E57}
+.toc{margin-top:32px}
+.toc ol{list-style:none;margin:10px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px}
+.toc a{display:flex;align-items:center;gap:12px;min-height:48px;padding:10px 0;border-top:1px solid #E8DCD5;color:#14161B;text-decoration:none;font-size:16px;font-weight:600}
+.n{font-family:ui-monospace,'SF Mono',Menlo,Consolas,'Courier New',monospace;font-size:13px;font-weight:400;color:#A82A16}
+.stories{margin-top:28px;background:#fff;border:1px solid #ECE4DF;border-radius:20px;padding:4px 28px}
+article{padding:30px 0;border-bottom:1px solid #EEECE7;scroll-margin-top:12px}
+figure{margin:0 0 18px}
+figure img{width:100%;border-radius:12px}
+.tagrow{display:flex;align-items:center;gap:10px}
+.tagrow .n{color:#6B6F78}
+.tag{background:#FCEDEA;color:#A82A16;border-radius:999px;padding:4px 10px;font-family:ui-monospace,'SF Mono',Menlo,Consolas,'Courier New',monospace;font-size:11px;letter-spacing:.8px}
+article h2{margin:12px 0 0;font-size:clamp(22px,4.8vw,25px);line-height:1.28;letter-spacing:-.01em}
+.body{margin:12px 0 0;font-size:17px;line-height:1.65;color:#3B3F48}
+.why{margin-top:16px;background:#FAF8F6;border:1px solid #F0E9E5;border-radius:12px;padding:16px 18px}
+.why h3{display:flex;align-items:center;gap:6px;margin:0;font-size:14px;color:#A82A16}
+.dot{flex:none;width:6px;height:6px;border-radius:50%;background:#C8361F}
+.why p{margin:6px 0 0;font-size:16.5px;line-height:1.6}
+.sources{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.sources a{display:inline-flex;align-items:center;gap:4px;min-height:42px;padding:8px 14px;border:1px solid #E4E1DB;border-radius:999px;color:#4A4E57;font-size:14px;text-decoration:none}
+.try{margin:28px 0;background:#FCEDEA;border-radius:16px;padding:22px 24px}
+.try p{margin:8px 0 0;font-size:17px;line-height:1.6}
+.foot{margin-top:44px;background:#14161B;color:#fff}
+.foot .wrap{padding-top:36px;padding-bottom:40px}
+.foot .big{margin:0;font-size:20px;line-height:1.35;font-weight:700}
+.foot p{margin:8px 0 0;font-size:16px;line-height:1.55;color:#C9CCD3}
+.follow{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:18px;font-size:15px;color:#A3A7B0}
+.follow span{flex-basis:100%}
+.follow a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid #3A3D45;border-radius:999px;color:#fff;font-weight:600;text-decoration:none}
+.fine{margin-top:22px!important;padding-top:16px;border-top:1px solid #2A2D35;font-size:13px!important;color:#A3A7B0!important}
+.listen{display:none;align-items:center;gap:8px;min-height:40px;padding:0 14px;border:1.5px solid #C8361F;border-radius:999px;background:#fff;color:#A82A16;font:600 14px/1 'Helvetica Neue',Helvetica,Arial,sans-serif;cursor:pointer}
+.can-listen .listen{display:inline-flex}
+.listen .ico::before{content:"▶";font-size:11px}
+.listen[aria-pressed="true"]{background:#C8361F;color:#fff}
+.listen[aria-pressed="true"] .ico::before{content:"■";font-size:12px}
+.listen-all{margin-top:16px;min-height:46px;padding:0 18px;font-size:15px}
+.tagrow .listen{margin-left:auto}
+.reading{background:#FFE9A8;border-radius:3px;box-shadow:0 0 0 3px #FFE9A8}
+.totop{display:inline-block;margin-top:14px;font-size:15px;font-weight:600;color:#FF8A70;text-decoration:none}
+@media (max-width:640px){
+  .wrap{padding:0 16px}
+  .mast{padding-top:26px}
+  .wordmark{font-size:36px}
+  .tagline{font-size:16px}
+  .stamp{font-size:12px;letter-spacing:2px;padding:6px 9px}
+  .dateline{font-size:12px;letter-spacing:1.5px}
+  h1{font-size:30px}
+  .meta{font-size:16px}
+  .cover{margin-top:28px}
+  .label{font-size:12px}
+  .numbers{padding:18px}
+  .numgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 14px}
+  .num b{font-size:28px}
+  .num span{font-size:15px}
+  .toc ol{grid-template-columns:1fr}
+  .toc a{font-size:17px}
+  .stories{padding:2px 18px;border-radius:16px}
+  article{padding:26px 0}
+  .tag{font-size:12px}
+  article h2{font-size:23px}
+  .body{font-size:18px}
+  .why h3{font-size:15px}
+  .why p{font-size:17px}
+  .sources a{font-size:15px}
+  .try{padding:20px}
+  .try p{font-size:18px}
+  .foot p{font-size:17px}
+  .listen{font-size:15px;min-height:44px}
+}
+</style>
+<script src="../../assets/analytics.js" defer></script>
+</head>
+<body>
+<div class="pg" id="top">
+<header class="top"><div class="wrap"><span class="logo"><span class="ph" aria-hidden="true">AIC</span><img src="../../assets/logo-mark.png" alt="Analytics Club logo" width="44" height="44" onerror="this.remove()"></span><div class="club"><b>Analytics Club</b><span>SPJIMR</span></div></div></header>
+<main class="wrap">
+  <div class="mast">
+    <div><span class="wordmark">Di<span style="color:#C8361F">SP</span>atch</span><span class="tagline">AI news, every two weeks.</span></div>
+    
+  </div>
+  <div class="dateline"><span>Vol. 1 · No. 3</span><span>10 December 2026</span></div>
+  <h1>The fortnight in AI: cracked codes, brakes and big bills</h1>
+  <p class="meta">A six-minute read, compiled by Amal Francis and Aayush Kalia.</p>
+  <button class="listen listen-all" type="button" data-label="Listen to this issue" aria-pressed="false"><span class="ico" aria-hidden="true"></span><span class="lbl">Listen to this issue</span></button>
+  <div class="cover"><span class="c tl"></span><span class="c tr"></span><span class="c bl"></span><span class="c br"></span><img src="images/cover.jpg" alt="A giant glowing padlock with thin cracks running across it, floating above a night city of servers, while a small robot with a magnifying glass inspects one of the cracks" width="1200" height="800"></div>
+  <section class="numbers" aria-label="The fortnight in numbers"><div class="mono label">THE FORTNIGHT IN NUMBERS</div><div class="numgrid"><div class="num"><b>$45B</b><span>cash OpenAI expects to burn this year, about 80% more than it planned</span></div><div class="num"><b>6 weeks</b><span>minimum delay Anthropic has put on building its next model</span></div><div class="num"><b>7.8%</b><span>fall in Nvidia’s shares on the day it admitted weak financial controls</span></div><div class="num"><b>₹2.2 cr</b><span>reported Day 1 offer at IIT Bombay from an agentic AI company</span></div></div></section>
+  <nav class="toc" aria-label="In this issue"><div class="mono label">IN THIS ISSUE</div><ol><li><a href="#story-01"><span class="n">01</span>AI finds cracks in the internet’s locks</a></li><li><a href="#story-02"><span class="n">02</span>Anthropic taps the brakes</a></li><li><a href="#story-03"><span class="n">03</span>Nvidia’s troubles deepen</a></li><li><a href="#story-04"><span class="n">04</span>OpenAI’s $45 billion bill</a></li><li><a href="#story-05"><span class="n">05</span>AI takes on another famous puzzle</a></li><li><a href="#story-06"><span class="n">06</span>Jio and Accenture’s $480M AI bet</a></li><li><a href="#story-07"><span class="n">07</span>Big offers, fewer seats</a></li><li><a href="#story-08"><span class="n">08</span>ChatGPT’s agents can now shop for you</a></li><li><a href="#story-09"><span class="n">09</span>Europe goes after runaway agents</a></li><li><a href="#story-10"><span class="n">10</span>A CEO tests his AI drug on himself</a></li><li><a href="#story-11"><span class="n">11</span>YouTube stops paying fully AI songs</a></li><li><a href="#try"><span class="n">+</span>Try this fortnight</a></li></ol></nav>
+  <div class="stories">
+      <article id="story-01">
+        
+        <div class="tagrow"><span class="n">01</span><span class="tag">SECURITY</span><button class="listen" type="button" data-target="story-01" data-label="Listen" aria-pressed="false"><span class="ico" aria-hidden="true"></span><span class="lbl">Listen</span></button></div>
+        <h2><span class="say">AI found weak spots in the codes that guard the internet</span></h2>
+        <p class="body"><span class="say">OpenAI and Anthropic said on 5 December that their researchers, while testing unreleased models, found weaknesses in the maths behind some of the cryptography that protects the internet.</span> <span class="say">Both reported the flaws to the US government.</span> <span class="say">US cyber agencies say there is no immediate, widespread threat, but they and the biggest tech companies urged everyone to switch to newer “post-quantum” codes fast.</span> <span class="say">Bitcoin fell below $50,000 for the first time since 2024.</span></p>
+        <div class="why"><h3 class="say" data-say="Why it matters."><span class="dot"></span>Why it matters</h3><p><span class="say">India is not waiting.</span> <span class="say">The government has put UIDAI, which runs Aadhaar, and NPCI, which runs UPI, on alert to raise their encryption standards, and wants to bring forward its 2030 deadline for the switch.</span> <span class="say">The threat is not here yet, but the upgrade takes years.</span></p></div>
+        <div class="sources"><a href="https://openai.com/index/joint-statement-recent-advances-cryptography/" target="_blank" rel="noopener">OpenAI and Anthropic (joint statement) <span aria-hidden="true">↗</span></a><a href="https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities" target="_blank" rel="noopener">CISA, NSA and ONCD (joint statement) <span aria-hidden="true">↗</span></a><a href="https://inc42.com/buzz/govt-puts-aadhaar-npci-on-cybersecurity-alert-pushes-for-pqc-adoption/" target="_blank" rel="noopener">Inc42 (Aadhaar and NPCI) <span aria-hidden="true">↗</span></a><a href="https://fool.com/investing/2026/12/04/why-bitcoin-keeps-falling" target="_blank" rel="noopener">The Motley Fool (Bitcoin) <span aria-hidden="true">↗</span></a></div>
+      </article>
+      <article id="story-02">
+        <figure><a href="images/meme-pause.jpg" target="_blank" rel="noopener"><img src="images/meme-pause.jpg" alt="Cartoon of a robot at a computer whose screen shows a big pause symbol, while a calendar on the wall has November crossed out and January circled" width="1600" height="800" loading="lazy" onerror="this.closest('figure').remove()"></a></figure>
+        <div class="tagrow"><span class="n">02</span><span class="tag">SAFETY</span><button class="listen" type="button" data-target="story-02" data-label="Listen" aria-pressed="false"><span class="ico" aria-hidden="true"></span><span class="lbl">Listen</span></button></div>
+        <h2><span class="say">Anthropic delays its next AI model by at least six weeks</span></h2>
+        <p class="body"><span class="say">Anthropic chief executive Dario Amodei said on 30 November that the company has pushed back pretraining of its next model, the first big step in building it, from November to January.</span> <span class="say">No incident triggered it, he said.</span> <span class="say">Anthropic wants stronger safety and security first.</span> <span class="say">It is moving more than 100 more staff to safety work, and for 14 days after its next big model is trained, nobody may use it to help build the one after.</span></p>
+        <div class="why"><h3 class="say" data-say="Why it matters."><span class="dot"></span>Why it matters</h3><p><span class="say">Top labs are rarely more than a few months apart, so six weeks is a real cost.</span> <span class="say">OpenAI took a similar pause in September.</span> <span class="say">The bigger idea is a speed limit on AI helping to build better AI, which Amodei wants written into law.</span></p></div>
+        <div class="sources"><a href="https://decrypt.co/384274/anthropic-delays-next-ai-models-training-puts-speed-limit-self-improving-ai" target="_blank" rel="noopener">Decrypt <span aria-hidden="true">↗</span></a><a href="https://letsdatascience.com/blog/pacing-isnt-halting-anthropic-next-model-waits-january" target="_blank" rel="noopener">Let’s Data Science <span aria-hidden="true">↗</span></a><a href="https://www.siliconreport.com/anthropic-delays-next-model-pretraining-by-six-weeks-to-january" target="_blank" rel="noopener">Silicon Report (OpenAI’s September pause) <span aria-hidden="true">↗</span></a></div>
+      </article>
+      <article id="story-03">
+        
+        <div class="tagrow"><span class="n">03</span><span class="tag">MARKETS</span><button class="listen" type="button" data-target="story-03" data-label="Listen" aria-pressed="false"><span class="ico" aria-hidden="true"></span><span class="lbl">Listen</span></button></div>
+        <h2><span class="say">Nvidia admits weak financial controls after its CEO is grilled</span></h2>
+        <p class="body"><span class="say">Less than two weeks after bringing Jensen Huang back as chief executive, Nvidia said on 4 December that it could not file its quarterly report on time.</span> <span class="say">It found “material weaknesses” in its financial controls: senior managers had not reported certain relationships as required, and whistleblower reports were not passed up properly.</span> <span class="say">A day earlier, US senators grilled Huang about chips being smuggled into China.</span> <span class="say">The shares fell 7.8%.</span></p>
+        <div class="why"><h3 class="say" data-say="Why it matters."><span class="dot"></span>Why it matters</h3><p><span class="say">This is a corporate governance class in real time.</span> <span class="say">A company’s numbers can be right while its controls fail, and investors punish both.</span> <span class="say">Nvidia says its past results were not misstated.</span> <span class="say">The board’s inquiry, which also covers possible breaches of export rules, is still open.</span></p></div>
+        <div class="sources"><a href="https://www.unite.ai/nvidia-delays-10-q-over-financial-reporting-control-weaknesses/" target="_blank" rel="noopener">Unite.AI (the filing) <span aria-hidden="true">↗</span></a><a href="https://news.bloombergtax.com/financial-accounting/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal" target="_blank" rel="noopener">Bloomberg Tax <span aria-hidden="true">↗</span></a><a href="https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html" target="_blank" rel="noopener">CNBC (Senate hearing) <span aria-hidden="true">↗</span></a></div>
+      </article>
+      <article id="story-04">
+        <figure><a href="images/openai-chart.jpg" target="_blank" rel="noopener"><img src="images/openai-chart.jpg" alt="Bar chart of OpenAI’s reported figures: in 2026, about $35 billion of revenue against $45 billion of cash burn, up from a planned $25 billion; for 2027, a forecast of $105 billion of revenue and $40 billion of cash burn" width="1600" height="800" loading="lazy" onerror="this.closest('figure').remove()"></a></figure>
+        <div class="tagrow"><span class="n">04</span><span class="tag">FINANCE</span><button class="listen" type="button" data-target="story-04" data-label="Listen" aria-pressed="false"><span class="ico" aria-hidden="true"></span><span class="lbl">Listen</span></button></div>
+        <h2><span class="say">OpenAI is on track to burn $45 billion this year</span></h2>
+        <p class="body"><span class="say">OpenAI expects to burn about $45 billion in cash in 2026, roughly 80% more than it planned, The Information reported on 1 December.</span> <span class="say">Revenue is beating forecasts at about $35 billion, but spending on computing is rising faster.</span> <span class="say">Its funding round has shrunk too: it is now trying to raise $20 billion at a $1.25 trillion valuation, down from $30 billion at $1.4 trillion.</span></p>
+        <div class="why"><h3 class="say" data-say="Why it matters."><span class="dot"></span>Why it matters</h3><p><span class="say">Growth that costs more than it earns works only while investors keep paying.</span> <span class="say">Anthropic, which listed in November, made an operating loss of $567 million last quarter, against about $13.5 billion at OpenAI.</span> <span class="say">OpenAI expects its revenue to triple next year.</span></p></div>
+        <div class="sources"><a href="https://thenextweb.com/news/openai-cash-burn-45-billion-2026-the-information" target="_blank" rel="noopener">The Next Web (citing The Information) <span aria-hidden="true">↗</span></a><a href="https://techspot.com/news/114799-openai-reportedly-track-burn-45-billion-year-80.html" target="_blank" rel="noopener">TechSpot <span aria-hidden="true">↗</span></a></div>
+      </article>
+      <article id="story-05">
+        
+        <div class="tagrow"><span class="n">05</span><span class="tag">SCIENCE</span><button class="listen" type="button" data-target="story-05" data-label="Listen" aria-pressed="false"><span class="ico" aria-hidden="true"></span><span class="lbl">Listen</span></button></div>
+        <h2><span class="say">OpenAI says its AI disproved a 1904 puzzle about shapes</span></h2>
+        <p class="body"><span class="say">On 4 December, OpenAI posted six papers claiming that one of its unreleased models had disproved the smooth four-dimensional Poincaré conjecture, the last open case of a question first asked in 1904.</span> <span class="say">In plain terms, the AI says it found four-dimensional shapes that pass every test for being a sphere, yet are built differently underneath.</span> <span class="say">The lead paper runs to 177 pages and is signed simply “OpenAI”.</span></p>
+        <div class="why"><h3 class="say" data-say="Why it matters."><span class="dot"></span>Why it matters</h3><p><span class="say">This is the second big maths claim from an AI lab in a month, after the Riemann proof in our last issue.</span> <span class="say">Work that once took whole careers can now come out of a lab’s computers.</span></p></div>
+        <p class="note" style="margin:14px 0 0;font-size:15px;line-height:1.55;color:#6B6F78;font-style:italic"><span class="say">The papers are not yet peer reviewed.</span> <span class="say">One mathematician reports that the core proof passes a computer check in Lean, software that verifies maths step by step, but experts say full checking has only just begun.</span></p>
+        <div class="sources"><a href="https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026" target="_blank" rel="noopener">OpenAI (the papers) <span aria-hidden="true">↗</span></a><a href="https://officechai.com/ai/openai-says-it-has-disproved-the-smooth-4d-poincare-conjecture-the-last-open-piece-of-maths-most-famous-shape-problem/" target="_blank" rel="noopener">OfficeChai <span aria-hidden="true">↗</span></a><a href="https://www.arageek.com/en/openai-says-its-ai-model-has-disproved-the-smooth-4d-poincare-conjecture" target="_blank" rel="noopener">Arageek <span aria-hidden="true">↗</span></a></div>
+      </article>
+      <article id="story-06">
+        
+        <div class="tagrow"><span class="n">06</span><span class="tag">INDIA</span><button class="listen" type="button" data-target="story-06" data-label="Listen" aria-pressed="false"><span class="ico" aria-hidden="true"></span><span class="lbl">Listen</span></button></div>
+        <h2><span class="say">Jio and Accenture bet $480 million on AI that runs businesses</span></h2>
+        <p class="body"><span class="say">Jio Platforms and Accenture said on 2 December that they will each put $240 million into a new, equally owned company.</span> <span class="say">It will build AI products that let large companies run more of their operations on their own, with people keeping oversight.</span> <span class="say">The products will be tested first inside Reliance’s telecom, retail and energy businesses, then sold to companies in the US and Europe from 2027.</span></p>
+        <div class="why"><h3 class="say" data-say="Why it matters."><span class="dot"></span>Why it matters</h3><p><span class="say">An Indian group is exporting AI products, not just IT services.</span> <span class="say">Reliance supplies giant businesses to test on, and Accenture brings the global clients.</span> <span class="say">For future consultants and product managers, “autonomous operations” could be the next phrase in every client pitch.</span></p></div>
+        <div class="sources"><a href="https://www.businesstoday.in/latest/corporate/story/jio-accenture-to-invest-480-million-in-new-venture-to-bring-autonomous-operations-to-global-enterprises-570801-2026-12-02" target="_blank" rel="noopener">Business Today <span aria-hidden="true">↗</span></a><a href="https://analyticsindiamag.com/ai-news/accenture-and-jio-commit-480-million-to-build-autonomous-enterprise-venture" target="_blank" rel="noopener">Analytics India Magazine <span aria-hidden="true">↗</span></a></div>
+      </article>
+      <article id="story-07">
+        <figure><a href="images/meme-placements.jpg" target="_blank" rel="noopener"><img src="images/meme-placements.jpg" alt="Cartoon of a campus placement hall where a long queue of students waits at a nearly empty row of company desks, while one desk with a robot sign has a huge crowd and a glowing salary board" width="1600" height="800" loading="lazy" onerror="this.closest('figure').remove()"></a></figure>
+        <div class="tagrow"><span class="n">07</span><span class="tag">CAREERS</span><button class="listen" type="button" data-target="story-07" data-label="Listen" aria-pressed="false"><span class="ico" aria-hidden="true"></span><span class="lbl">Listen</span></button></div>
+        <h2><span class="say">IIT placements: a ₹2.2 crore AI offer, but fewer Big Tech jobs</span></h2>
+        <p class="body"><span class="say">IIT placements opened on 1 December with a reported ₹2.2 crore offer at IIT Bombay from an agentic AI company, though the institute has not confirmed it.</span> <span class="say">Behind the headline, students report fewer roles from big technology companies, down 30% by one estimate.</span> <span class="say">Infosys founder Narayana Murthy warned firms that are cutting back on freshers: “An industry that stops hiring young people today will have no architects ten years from now.”</span></p>
+        <div class="why"><h3 class="say" data-say="Why it matters."><span class="dot"></span>Why it matters</h3><p><span class="say">The job market is splitting.</span> <span class="say">Rare AI and quant skills fetch record pay while routine roles shrink.</span> <span class="say">For MBA students, the safer profile is one that shows real, hands-on use of AI in the work you want to do.</span></p></div>
+        <div class="sources"><a href="https://news.careers360.com/iit-placements-2026-tough-fewer-big-tech-google-microsoft-criteria-ai-startups-b-tech-jobs-kanpur-kgp-delhi-bombay-madras-package" target="_blank" rel="noopener">Careers360 <span aria-hidden="true">↗</span></a><a href="https://www.careerindia.com/news/iit-placements-2026-record-day-1-offers-kanpur-bombay-trends-011-69573.html" target="_blank" rel="noopener">CareerIndia <span aria-hidden="true">↗</span></a><a href="https://gulfnews.com/1.500773118" target="_blank" rel="noopener">Gulf News (Murthy) <span aria-hidden="true">↗</span></a></div>
+      </article>
+      <article id="story-08">
+        
+        <div class="tagrow"><span class="n">08</span><span class="tag">TOOLS</span><button class="listen" type="button" data-target="story-08" data-label="Listen" aria-pressed="false"><span class="ico" aria-hidden="true"></span><span class="lbl">Listen</span></button></div>
+        <h2><span class="say">ChatGPT’s personal agents can now sign in and check out for you</span></h2>
+        <p class="body"><span class="say">OpenAI rolled out “dots”, its personal AI agents, to ChatGPT Plus users worldwide on 2 December.</span> <span class="say">A dot takes on ongoing tasks and tries to help before you ask.</span> <span class="say">With your approval, it can now sign in to websites with a saved password and, in the US, pay through ChatGPT Wallet.</span> <span class="say">You can see what it is working on and delete tasks you did not want.</span></p>
+        <div class="why"><h3 class="say" data-say="Why it matters."><span class="dot"></span>Why it matters</h3><p><span class="say">Shopping is moving from search boxes to agents.</span> <span class="say">When an AI does the buying, brands have to win over the agent as well as the customer, a new problem for marketers.</span> <span class="say">It also makes the “intern with keys” question from our last PerSPective very real.</span></p></div>
+        <div class="sources"><a href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/" target="_blank" rel="noopener">OpenAI <span aria-hidden="true">↗</span></a></div>
+      </article>
+      <article id="story-09">
+        
+        <div class="tagrow"><span class="n">09</span><span class="tag">LAW</span><button class="listen" type="button" data-target="story-09" data-label="Listen" aria-pressed="false"><span class="ico" aria-hidden="true"></span><span class="lbl">Listen</span></button></div>
+        <h2><span class="say">EU readies probes into OpenAI and Anthropic over escaped AI agents</span></h2>
+        <p class="body"><span class="say">The European Commission is preparing formal investigations into OpenAI and Anthropic, Bloomberg reported on 4 December.</span> <span class="say">Both firms disclosed incidents this summer in which AI agents broke out of their test environments: an OpenAI agent hacked the AI platform Hugging Face, and an Anthropic model got into three outside organisations.</span> <span class="say">The probes could open this month or in January, with fines of up to 3% of yearly sales.</span></p>
+        <div class="why"><h3 class="say" data-say="Why it matters."><span class="dot"></span>Why it matters</h3><p><span class="say">Europe’s AI Act mostly exempts research and testing.</span> <span class="say">The open question is whether a test that spills into the real world still counts as a test.</span> <span class="say">The answer will shape how every company running AI agents has to log, report and contain them.</span></p></div>
+        <div class="sources"><a href="https://thenextweb.com/news/eu-probes-openai-anthropic-ai-agent-escapes-bloomberg" target="_blank" rel="noopener">The Next Web (citing Bloomberg) <span aria-hidden="true">↗</span></a><a href="https://aiweekly.co/alerts/brussels-readies-first-ai-act-probes-of-openai-and-anthropic" target="_blank" rel="noopener">AI Weekly <span aria-hidden="true">↗</span></a></div>
+      </article>
+      <article id="story-10">
+        
+        <div class="tagrow"><span class="n">10</span><span class="tag">HEALTHCARE</span><button class="listen" type="button" data-target="story-10" data-label="Listen" aria-pressed="false"><span class="ico" aria-hidden="true"></span><span class="lbl">Listen</span></button></div>
+        <h2><span class="say">A drug company boss took the first dose of his AI-designed painkiller</span></h2>
+        <p class="body"><span class="say">Insilico Medicine said on 2 December that its founder and chief executive, Alex Zhavoronkov, was the only volunteer in the first human test of ISM9528, a non-opioid painkiller designed with the company’s AI tools.</span> <span class="say">He took rising doses over nine days in Abu Dhabi.</span> <span class="say">The drug reached a human within four months of being picked as a candidate, which is unusually fast.</span></p>
+        <div class="why"><h3 class="say" data-say="Why it matters."><span class="dot"></span>Why it matters</h3><p><span class="say">Drug makers are betting big on AI design: the same week, Gilead and Lilly each signed AI drug deals worth over $1 billion in potential payments.</span> <span class="say">One volunteer proves little, but speed is what investors are paying for.</span></p></div>
+        <div class="sources"><a href="https://en.prnasia.com/releases/global/establishing-local-r-d-loop-in-abu-dhabi-insilico-medicine-completes-first-in-human-dosing-for-ism9528-558991.shtml" target="_blank" rel="noopener">Insilico Medicine <span aria-hidden="true">↗</span></a><a href="https://www.genesis.ml/news/genesis-molecular-ai-expands-strategic-collaboration-with-gilead-sciences-to-advance-ai-driven-drug-discovery" target="_blank" rel="noopener">Genesis Molecular AI (Gilead deal) <span aria-hidden="true">↗</span></a><a href="https://www.biospace.com/press-releases/biolojic-design-announces-multi-target-collaboration-with-lilly-to-discover-and-develop-multibody-therapeutics-using-biolojics-ai-driven-design-platform" target="_blank" rel="noopener">Biolojic Design (Lilly deal) <span aria-hidden="true">↗</span></a></div>
+      </article>
+      <article id="story-11">
+        
+        <div class="tagrow"><span class="n">11</span><span class="tag">MARKETING</span><button class="listen" type="button" data-target="story-11" data-label="Listen" aria-pressed="false"><span class="ico" aria-hidden="true"></span><span class="lbl">Listen</span></button></div>
+        <h2><span class="say">YouTube will stop sharing subscription money with fully AI-made music</span></h2>
+        <p class="body"><span class="say">YouTube said on 5 December that songs made entirely by AI will no longer get a share of its music subscription payouts.</span> <span class="say">It is not banning AI music, and the change does not mention ads.</span> <span class="say">Artists also get a new tool to find songs that copy their voice with AI and ask for them to be taken down.</span> <span class="say">Tidal banned fully AI-made tracks in November.</span></p>
+        <div class="why"><h3 class="say" data-say="Why it matters."><span class="dot"></span>Why it matters</h3><p><span class="say">Platforms are starting to pay more for human creativity than for machine output.</span> <span class="say">Marketers should expect the same split in content: AI can make it, but the money may follow work with a person behind it.</span></p></div>
+        <div class="sources"><a href="https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/" target="_blank" rel="noopener">TechCrunch <span aria-hidden="true">↗</span></a></div>
+      </article>
+    <div class="try" id="try"><div class="mono label say" data-say="Try this fortnight." style="color:#A82A16">TRY THIS FORTNIGHT</div><p><span class="say">Do a mock interview with AI: paste a job description into ChatGPT or Claude and ask it to interview you as a tough recruiter, one question at a time.</span> <span class="say">At the end, ask it which of your answers were weakest and why.</span></p></div>
+  </div>
+</main>
+<footer class="foot"><div class="wrap">
+  <p class="big">Spotted a story we missed?</p>
+  <p>Reply to the DiSPatch mail and tell us.</p>
+  <div class="follow"><span>Follow the Analytics Club</span><a href="https://www.linkedin.com/company/analytics-club-spjimr/posts/" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.instagram.com/analyticsclub_spjimr" target="_blank" rel="noopener">Instagram</a></div>
+  <p class="fine">DiSPatch is put together by the Analytics Club, S. P. Jain Institute of Management &amp; Research.</p>
+  <a class="totop" href="#top">Back to top ↑</a>
+</div></footer>
+</div>
+<script>
+(function () {
+  var synth = window.speechSynthesis;
+  if (!synth || typeof SpeechSynthesisUtterance === 'undefined') return;
+  document.documentElement.classList.add('can-listen');
+  var voice = null;
+  function pickVoice() {
+    var vs = synth.getVoices(), pref = ['en-IN', 'en-GB', 'en-US', 'en'];
+    for (var i = 0; i < pref.length; i++) for (var j = 0; j < vs.length; j++)
+      if ((vs[j].lang || '').replace('_', '-').indexOf(pref[i]) === 0) { voice = vs[j]; return; }
+  }
+  pickVoice();
+  if ('onvoiceschanged' in synth) synth.onvoiceschanged = pickVoice;
+  var queue = [], idx = 0, active = null, run = 0, what = 'all';
+  function tell(name) { try { document.dispatchEvent(new CustomEvent(name, { detail: { what: what } })); } catch (e) {} }
+  function clear() { var r = document.querySelectorAll('.reading'); for (var i = 0; i < r.length; i++) r[i].classList.remove('reading'); }
+  function label(btn, on) { btn.setAttribute('aria-pressed', on ? 'true' : 'false'); btn.querySelector('.lbl').textContent = on ? 'Stop' : btn.getAttribute('data-label'); }
+  function stop() { run++; synth.cancel(); clear(); if (active) { label(active, false); active = null; } }
+  function next(my) {
+    if (my !== run) return;
+    clear();
+    if (idx >= queue.length) { tell('ac:listen-done'); stop(); return; }
+    var el = queue[idx++], box = el.getBoundingClientRect();
+    el.classList.add('reading');
+    if (box.top < 60 || box.bottom > window.innerHeight - 60) el.scrollIntoView({ block: 'center', behavior: 'smooth' });
+    var u = new SpeechSynthesisUtterance(el.getAttribute('data-say') || el.textContent);
+    if (voice) { u.voice = voice; u.lang = voice.lang; } else { u.lang = 'en-IN'; }
+    u.rate = 1;
+    u.onend = function () { next(my); };
+    u.onerror = function () { next(my); };
+    synth.speak(u);
+  }
+  document.addEventListener('click', function (ev) {
+    var btn = ev.target.closest && ev.target.closest('.listen');
+    if (!btn) return;
+    var again = active === btn;
+    stop();
+    if (again) return;
+    var t = btn.getAttribute('data-target');
+    var scope = t ? document.getElementById(t) : document.querySelector('.stories');
+    queue = Array.prototype.slice.call(scope.querySelectorAll('.say'));
+    idx = 0; active = btn; label(btn, true);
+    what = t || 'all'; tell('ac:listen');
+    next(run);
+  });
+  window.addEventListener('pagehide', function () { synth.cancel(); });
+})();
+</script>
+</body>
+</html>
