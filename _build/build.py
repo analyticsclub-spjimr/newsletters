@@ -49,6 +49,12 @@ def e(t):
     return escape(t, quote=False)
 
 
+def issue_date(t):
+    # zero-width non-joiner after the day stops Gmail and Apple Mail linking the date
+    d, rest = t.split(' ', 1)
+    return e(d) + '&zwnj;&nbsp;' + e(rest).replace(' ', '&nbsp;')
+
+
 def et(t):
     """Like e(), with neat line endings. Used only in the email."""
     return escape(tie(t), quote=False)
@@ -451,7 +457,8 @@ def article_body(issue, A, canvas=False):
             cap = f'<figcaption>{e(b[3])}</figcaption>' if len(b) > 3 and b[3] else ''
             out.append(f'<figure><img src="{src(b[1])}" alt="{a(b[2])}" width="1600" height="800" loading="lazy"{onerr}>{cap}</figure>')
         elif kind == 'end':
-            out.append(f'<p class="end">{says(b[1])}</p>')
+            # a blank line in the text starts a new line inside the same box
+            out.append(f'<p class="end">{"<br><br>".join(says(x) for x in b[1].split(chr(10)+chr(10)))}</p>')
     flush()
     stamp = f'<span class="stamp">{"<br>".join(e(x) for x in issue["stamp"])}</span>' if issue.get('stamp') else ''
     root_cls = 'pg can-listen' if canvas else 'pg'
@@ -566,13 +573,13 @@ def email_inner(issue, A):
       <div style="font-size:16px;line-height:20px;font-weight:bold;color:{INK};">{et(C.CLUB)}</div>
       <div style="font-size:12px;line-height:16px;letter-spacing:2px;color:{MUTED};">{et(C.SCHOOL_SHORT)}</div>
     </td>
-    <td valign="middle" align="right" style="text-align:right;font-family:{TYPE};font-size:12px;line-height:18px;letter-spacing:1px;color:{MUTED};white-space:nowrap;">ISSUE {issue["number"]:02d}<br>{et(issue["date_short"])}</td>
   </tr></table>
 </td></tr>
 
 <tr><td class="px" style="padding:22px 24px 22px 24px;border-bottom:1px solid #EEECE7;">
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
     <td valign="bottom" style="text-align:left;">
+      <div style="padding-bottom:10px;font-family:{TYPE};font-size:12px;line-height:18px;letter-spacing:1px;color:{MUTED};white-space:nowrap;">ISSUE {issue["number"]:02d} &middot; {issue_date(issue["date_short"])}</div>
       <div class="wm" style="font-family:{WORD};font-size:44px;line-height:48px;font-weight:bold;color:{INK};letter-spacing:-0.5px;">{wordmark(n)}</div>
       <div style="padding-top:8px;font-family:{SANS};font-size:16px;line-height:22px;color:{MUTED};">{et(n["tagline"])}</div>
     </td>

@@ -29,8 +29,8 @@ ISSUE = {
     # Email
     'subject': 'Who owns the ending? | PerSPective #3',
     'preheader': 'A studio used AI to give a famous Bollywood tragedy a happy ending. What it means for managers.',
-    'intro_text': 'PerSPective is back. This time Aayush Kalia looks at Bollywood, where AI has started rewriting '
-                  'endings and copying faces.',
+    'intro_text': 'Our PGP2s are done with placements and our PGP1s are deep in end-term prep, so this time we kept it '
+                  'light. Aayush Kalia looks at Bollywood, where AI has started rewriting endings and copying faces.',
     'email_kicker': 'AI × Bollywood',
     'email_headline': 'Who owns the ending?',
     'email_teaser': 'Last year, a studio used AI to give one of Bollywood’s best loved tragedies a happy ending, '
@@ -51,7 +51,7 @@ BODY = [
     ('h2', '2025: the studio owns the ending'),
     ('p', 'Bollywood has a proud tradition of killing the hero in the last ten minutes, so the audience can cry all the way to the parking lot. Raanjhanaa did exactly that in 2013, and audiences loved it for it. Then, on 1 August 2025, Eros International re-released the Tamil version with an AI-made happy ending, where the hero opens his eyes. Not with a doctor. With AI.'),
     ('fig', 'images/ai-surgeon.jpg', 'A robot in green surgical scrubs presses glowing defibrillator paddles onto a film reel lying on a hospital bed, while a heart monitor shows a heartbeat spike', 'Not with a doctor. With AI.'),
-    ('p', 'Nobody asked the director. Aanand L Rai said it “sets a deeply troubling precedent” and called it “a breach of the very idea of authorship.” Dhanush, the lead actor, said the new ending “stripped the film of its very soul,” and that it went ahead despite his clear objection.'),
+    ('p', 'Nobody asked the director. Aanand L Rai said it “sets a deeply troubling precedent” and called it “a breach of the very idea of authorship.” Dhanush, the lead actor, said it had “completely disturbed” him, and that it went ahead despite his clear objection.'),
     ('p', 'Eros did not back down. Its CEO Pradeep Dwivedi called it “a human-directed reinterpretation using AI as a tool, akin to VFX, editing, or colour grading enhancements,” and pointed out that the original film remains untouched.'),
     ('p', 'And the audience? In some theatres, people whistled and clapped when the hero woke up. Every Indian family has one uncle who walks out of a sad film asking why the hero could not just move to Canada. For one evening, that uncle won. So the studio, the creators and the customers each wanted something different, and each one had a point.'),
     ('fig', 'images/uncle-meme.jpg', 'Two cartoon panels of the same moustached uncle in a cinema. In 2013 he sobs into a handkerchief with popcorn spilled on his lap. After an arrow labelled AI ending, in 2025 he stands on his seat cheering and whistling as popcorn flies', 'The uncle, before and after.'),
@@ -67,6 +67,6 @@ BODY = [
     ('point', '01', 'Old contracts do not cover new tools', 'Eros saw a legal right. Rai saw a breach of trust. Both were reading agreements written long before AI could rewrite a climax. If your contracts are older than ChatGPT, read them again.'),
     ('point', '02', 'Customers and creators can want opposite things', 'The fans cheered. The makers felt betrayed. Anyone whose case competition deck was “improved” by a teammate at 3 am knows that feeling. Before you press “generate”, decide whose trust you can least afford to lose.'),
     ('point', '03', 'Treat identity as an asset with a licence, not a free input', 'A face, a voice or a catchphrase has a price, and the courts are now saying so clearly. Pay for it, or leave it alone.'),
-    ('quote', '“It is a breach of the very idea of authorship.”', 'Aanand L Rai, director, Raanjhanaa'),
-    ('end', 'Somewhere, a studio executive is already wondering which other tragic ending audiences would pay to undo. Our only request: leave Devdas alone.'),
+    ('quote', '“This alternate ending has stripped the film of its very soul.”', 'Dhanush, lead actor, Raanjhanaa'),
+    ('end', 'Before you let AI fix the ending, ask who wrote the beginning.\n\nTHE END. (Director approved.)'),
 ]
