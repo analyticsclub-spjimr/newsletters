@@ -311,6 +311,58 @@ def page_body(issue, A, canvas=False):
 </div>'''
 
 
+# ------------------------------------------------------------------ festive theme (issue opts in with 'theme': 'festive')
+FESTIVE_CSS = """
+.fest-lights{display:block;width:100%;height:auto;margin:6px 0 -22px;pointer-events:none}
+.mast .wordmark{position:relative}
+.fest-hat{position:absolute;left:-.08em;top:-.36em;width:.86em;height:auto;transform:rotate(-14deg);pointer-events:none}
+.fest-greet{margin:36px 0 0}
+.fest-greet img{display:block;width:100%;height:auto;border-radius:16px}
+.fest-snow{display:block;width:100%;height:auto;margin:28px 0 -6px;pointer-events:none}
+"""
+
+
+def festive_page(html, issue):
+    if issue.get('theme') != 'festive':
+        return html
+    html = html.replace('</style>', FESTIVE_CSS + '</style>', 1)
+    html = html.replace('<main class="wrap">\n  <div class="mast">',
+                        '<main class="wrap">\n  <img class="fest-lights" src="images/festive-lights.png" alt="" width="1200" height="174">\n  <div class="mast">', 1)
+    html = html.replace('<div class="mast">\n    <div><span class="wordmark">',
+                        '<div class="mast">\n    <div><span class="wordmark"><img class="fest-hat" src="images/festive-hat.png" alt="" width="240" height="167">', 1)
+    greet = (f'<figure class="fest-greet"><img src="images/festive-greeting.jpg" width="1600" height="800" '
+             f'alt="{a(issue.get("greeting_alt", "Happy holidays from the Analytics Club"))}"></figure>\n'
+             '  <img class="fest-snow" src="images/festive-snow.png" alt="" width="1200" height="240">\n')
+    html = html.replace('</main>\n<footer', greet + '</main>\n<footer', 1)
+    return html
+
+
+def festive_email(html, issue):
+    if issue.get('theme') != 'festive':
+        return html
+    n = newsletter(issue['newsletter'])
+    wm = re.search(r'<div class="wm" style="[^"]*">.*?</div>', html).group(0)
+    html = html.replace(wm, f'<div class="wm-fest"><img src="images/festive-wordmark.png" width="191" height="57" alt="{a(n["name"])}" '
+                            f'style="display:block;width:191px;height:auto;border:0;font-family:{WORD};font-size:40px;line-height:44px;font-weight:bold;color:{INK};"></div>', 1)
+    lights = ('<tr><td style="padding:0;line-height:0;font-size:0;"><img src="images/festive-lights.png" width="600" alt="" '
+              'style="display:block;width:100%;max-width:600px;height:auto;border:0;"></td></tr>\n')
+    logo_row = '<tr><td class="px" style="padding:22px 24px 0 24px;">'
+    assert logo_row in html
+    html = html.replace(logo_row, lights + logo_row, 1)
+    greet = (f'<tr><td class="px" style="padding:30px 24px 0 24px;"><img src="images/festive-greeting.jpg" width="552" '
+             f'alt="{a(issue.get("greeting_alt", "Happy holidays from the Analytics Club"))}" '
+             f'style="display:block;width:100%;max-width:552px;height:auto;border:0;border-radius:12px;font-family:{SANS};font-size:16px;line-height:22px;color:{INK};"></td></tr>\n')
+    reply = '<tr><td class="px" style="padding:30px 24px 0 24px;">\n  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="'
+    assert reply in html
+    html = html.replace(reply, greet + reply, 1)
+    snow = ('<tr><td style="padding:22px 0 0 0;line-height:0;font-size:0;"><img src="images/festive-snow.png" width="600" alt="" '
+            'style="display:block;width:100%;max-width:600px;height:auto;border:0;"></td></tr>\n')
+    fine = '<tr><td class="px" style="padding:18px 24px 26px 24px;'
+    assert fine in html
+    html = html.replace(fine, snow + fine, 1)
+    return html
+
+
 LISTEN_JS = """
 (function () {
   var synth = window.speechSynthesis;
@@ -490,6 +542,10 @@ def article_body(issue, A, canvas=False):
 
 
 def page_html(issue):
+    return festive_page(_page_html(issue), issue)
+
+
+def _page_html(issue):
     n = newsletter(issue['newsletter'])
     A = site_assets(issue)
     return retheme(f'''<!doctype html>
@@ -636,6 +692,10 @@ a[x-apple-data-detectors]{color:inherit!important;text-decoration:none!important
 
 
 def email_html(issue):
+    return festive_email(_email_html(issue), issue)
+
+
+def _email_html(issue):
     n = newsletter(issue['newsletter'])
     inner = email_inner(issue, site_assets(issue))
     # The preview line is visible on purpose: Chrome drops hidden text when the email is copied into Gmail,
