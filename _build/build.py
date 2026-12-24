@@ -342,8 +342,8 @@ def festive_email(html, issue):
         return html
     n = newsletter(issue['newsletter'])
     wm = re.search(r'<div class="wm" style="[^"]*">.*?</div>', html).group(0)
-    html = html.replace(wm, f'<div class="wm-fest"><img src="images/festive-wordmark.png" width="191" height="57" alt="{a(n["name"])}" '
-                            f'style="display:block;width:191px;height:auto;border:0;font-family:{WORD};font-size:40px;line-height:44px;font-weight:bold;color:{INK};"></div>', 1)
+    html = html.replace(wm, f'<div class="wm-fest"><img src="images/festive-wordmark.png" width="193" height="59" alt="{a(n["name"])}" '
+                            f'style="display:block;width:193px;height:auto;border:0;font-family:{WORD};font-size:40px;line-height:44px;font-weight:bold;color:{INK};"></div>', 1)
     lights = ('<tr><td style="padding:0;line-height:0;font-size:0;"><img src="images/festive-lights.png" width="600" alt="" '
               'style="display:block;width:100%;max-width:600px;height:auto;border:0;"></td></tr>\n')
     logo_row = '<tr><td class="px" style="padding:22px 24px 0 24px;">'

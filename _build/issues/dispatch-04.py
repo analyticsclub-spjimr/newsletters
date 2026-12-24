@@ -17,7 +17,7 @@ ISSUE = {'number': 4,
  'launch_intro': False,
  'theme': 'festive',
  'title': 'The fortnight in AI: the agents move in, and the gatekeepers push back',
- 'page_meta': 'A six-minute read, compiled by Aayush Kalia.',
+ 'page_meta': 'A six-minute read, compiled by Amal Francis and Aayush Kalia.',
  'cover': 'images/cover-festive.jpg',
  'cover_alt': 'A red sleigh flying over a snowy city at night, pulled by small white robots with rocket boosters, '
               'while a robot in a red Santa-style hat ticks off a to-do list on a tablet as parcels, shopping bags '
@@ -26,7 +26,7 @@ ISSUE = {'number': 4,
  'subject': 'DiSPatch #4: WhatsApp shuts out rival AI, Google’s $1B fine',
  'preheader': 'Plus AI that calls shops for you, the 8.1x gap at work, Nvidia’s wild week and India’s draft AI '
               'rules.',
- 'email_kicker': 'This fortnight’s AI news, about a six-minute read.',
+ 'email_kicker': 'This fortnight’s AI news by Amal Francis and Aayush Kalia, about a six-minute read.',
  'email_headline': 'Meta locks rival AI out of WhatsApp, and India wants answers',
  'email_teaser': 'Also in this issue: OpenAI and Google launch AI that clicks and calls for you, the gap between top '
                  'and typical companies hits 8.1x, Google’s record $1 billion fine, Nvidia’s wild week and India’s '
