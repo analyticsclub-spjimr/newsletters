@@ -344,19 +344,19 @@ def festive_email(html, issue):
     wm = re.search(r'<div class="wm" style="[^"]*">.*?</div>', html).group(0)
     html = html.replace(wm, f'<div class="wm-fest"><img src="images/festive-wordmark.png" width="193" height="59" alt="{a(n["name"])}" '
                             f'style="display:block;width:193px;height:auto;border:0;font-family:{WORD};font-size:40px;line-height:44px;font-weight:bold;color:{INK};"></div>', 1)
-    lights = ('<tr><td style="padding:0;line-height:0;font-size:0;"><img src="images/festive-lights.png" width="600" alt="" '
-              'style="display:block;width:100%;max-width:600px;height:auto;border:0;"></td></tr>\n')
+    lights = ('<tr><td style="padding:0;line-height:0;font-size:0;"><img src="images/festive-lights.png" width="100%" alt="" '
+              'style="display:block;max-width:100%;height:auto;border:0;"></td></tr>\n')
     logo_row = '<tr><td class="px" style="padding:22px 24px 0 24px;">'
     assert logo_row in html
     html = html.replace(logo_row, lights + logo_row, 1)
-    greet = (f'<tr><td class="px" style="padding:30px 24px 0 24px;"><img src="images/festive-greeting.jpg" width="552" '
+    greet = (f'<tr><td class="px" style="padding:30px 24px 0 24px;"><img src="images/festive-greeting.jpg" width="100%" '
              f'alt="{a(issue.get("greeting_alt", "Happy holidays from the Analytics Club"))}" '
-             f'style="display:block;width:100%;max-width:552px;height:auto;border:0;border-radius:12px;font-family:{SANS};font-size:16px;line-height:22px;color:{INK};"></td></tr>\n')
+             f'style="display:block;max-width:100%;height:auto;border:0;border-radius:12px;font-family:{SANS};font-size:16px;line-height:22px;color:{INK};"></td></tr>\n')
     reply = '<tr><td class="px" style="padding:30px 24px 0 24px;">\n  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="'
     assert reply in html
     html = html.replace(reply, greet + reply, 1)
-    snow = ('<tr><td style="padding:22px 0 0 0;line-height:0;font-size:0;"><img src="images/festive-snow.png" width="600" alt="" '
-            'style="display:block;width:100%;max-width:600px;height:auto;border:0;"></td></tr>\n')
+    snow = ('<tr><td style="padding:22px 0 0 0;line-height:0;font-size:0;"><img src="images/festive-snow.png" width="100%" alt="" '
+            'style="display:block;max-width:100%;height:auto;border:0;"></td></tr>\n')
     fine = '<tr><td class="px" style="padding:18px 24px 26px 24px;'
     assert fine in html
     html = html.replace(fine, snow + fine, 1)
